@@ -1,0 +1,20 @@
+slurm-*
+demo_images/*
+output
+tensorboard_logs
+*internal*
+guided-diffusion
+VIRTUAL_*
+llvm-project
+triton_backup
+performer
+loss*
+# Local experiment configs may contain machine-specific paths.
+configs_scripts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+txt.txt
+loss_*
+backup
