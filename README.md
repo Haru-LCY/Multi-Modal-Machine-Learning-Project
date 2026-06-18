@@ -14,29 +14,6 @@ full attention without hurting image quality.
   attention while improving inference efficiency.
 - 2D RoPE is important for compressed key-value attention.
 
-## Results
-
-The main empirical result is that full attention and NlogNAttn are both strong
-on ImageNet 512x512, while linear attention degrades image quality. The sample
-figures below show representative outputs from our runs.
-
-<table>
-  <tr>
-    <td align="center">
-      <img src="images/ourspretrain.png" alt="Our pretraining samples" width="100%">
-      <br><strong>Ours, pretraining</strong>
-    </td>
-    <td align="center">
-      <img src="images/finetune.png" alt="Our fine-tuning samples" width="100%">
-      <br><strong>Ours, fine-tuning</strong>
-    </td>
-    <td align="center">
-      <img src="images/baselinepretrain.png" alt="Baseline pretraining samples" width="100%">
-      <br><strong>Baseline, pretraining</strong>
-    </td>
-  </tr>
-</table>
-
 ## Repository Layout
 
 - `train.py`: training entrypoint.
